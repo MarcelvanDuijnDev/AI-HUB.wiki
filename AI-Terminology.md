@@ -1,5 +1,5 @@
 _!Tip: Use F3 to search terms_
-# AI Terminology
+**AI Terminology**
 |Terms|Explanation|
 |----|----|
 |Backpropagation|An algorithm used to calculate the gradient of a loss function with respect to the parameters of a neural network.|
