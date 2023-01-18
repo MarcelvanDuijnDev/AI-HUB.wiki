@@ -1,3 +1,5 @@
+[_home_](https://github.com/MarcelvanDuijnDev/AI-HUB/wiki)
+
 _!Tip: Use F3 to search terms_
 
 |Terms|Explanation|
