@@ -1,3 +1,5 @@
+[_home_](https://github.com/MarcelvanDuijnDev/AI-HUB/wiki)
+
 |Image Gen|Free|Cost|Examples|Reddit|
 |----|----|----|----|----|
 |[Midjourney](https://midjourney.com/home)|x|$10/month=~200img, $30/month=unlimited img|[_midjourney.com/showcase/top/_](https://midjourney.com/showcase/top/)|[r/midjourney](https://www.reddit.com/r/midjourney/)|
