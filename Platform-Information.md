@@ -12,3 +12,4 @@
 |[NovelAI](https://en.wikipedia.org/wiki/NovelAI)|[Diffusion model](https://en.wikipedia.org/wiki/Diffusion_model), [GPT](https://en.wikipedia.org/wiki/OpenAI#GPT)|[r/NovelAi](https://www.reddit.com/r/NovelAi/)|
 |Soundraw||
 |[Stable Diffusion](https://en.wikipedia.org/wiki/Stable_Diffusion)|[Diffusion Model](https://en.wikipedia.org/wiki/Diffusion_model)|[r/StableDiffusion](https://www.reddit.com/r/StableDiffusion/)|
+|PlaygroundAI|[Diffusion Model](https://en.wikipedia.org/wiki/Diffusion_model), [Dall-E 2](https://en.wikipedia.org/wiki/DALL-E)|
