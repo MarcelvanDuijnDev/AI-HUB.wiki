@@ -7,5 +7,6 @@
 ***
 **Other**
 * [AI Terminology](https://github.com/MarcelvanDuijnDev/AI-HUB/wiki/AI-Terminology)
+* [Interesting AI Forums/Websites](https://github.com/MarcelvanDuijnDev/AI-HUB/wiki/Interesting-AI)
 * [Platform Information](https://github.com/MarcelvanDuijnDev/AI-HUB/wiki/Platform-Information)
 ***
